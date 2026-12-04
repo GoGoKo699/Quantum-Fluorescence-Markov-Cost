@@ -1,0 +1,31 @@
+# Quantum Fluorescence Markov Cost
+
+This project counts the hidden states required for an autonomous continuous-time
+classical Markov arrival process to reproduce the unlabelled stationary
+timestamps of a resonantly driven two-level emitter.
+
+## Science
+
+- README.md states the state threshold, numerical examples, and reader routes.
+- science/model.md defines the physical and classical models, quantum waiting
+  transform, independent detector thinning, and stationary void probability.
+- science/exact-state-count.md proves the lower bound and constructs the
+  attaining variable-rate cycle. It covers real poles, independent Poisson
+  dark counts, and the divergence as detection becomes perfect.
+- science/finite-timing.md gives the finite-window exclusion test and its scope.
+- references/RELATED_WORK.md and references/references.bib give attribution.
+
+## Study
+
+- learning/README.md introduces the learning order.
+- learning/DAVIES_BRIDGE.md maps the selected source, E. B. Davies's Embeddable
+  Markov Matrices, to the project.
+- learning/MILESTONES.md gives the 30 linked milestones.
+
+## Reproduce
+
+- verification/README.md gives exact commands, tested regimes, and check limits.
+
+The state threshold concerns exact timestamp laws. The finite-window exclusion
+is a separate statistical result. The lower bound permits post-click memory;
+the matching simulator can use a reset without imposing it on the comparator.
