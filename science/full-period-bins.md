@@ -116,7 +116,7 @@ The output therefore gives a positive density. Its integral is one since $`f_4(0
 
 ### Turning a positive output into click rates
 
-In both cycle constructions, let $`r`$ be the positive or nonnegative output column and $`H=(-B)^{-1}r`$. Irreducibility of the cycle and a nonzero output imply that $`H`$ is strictly positive. The integral of the waiting density gives $`H_0=1`$ at the designated cycle start. Write $`D=\operatorname{diag}H`$. The no-click matrix $`D^{-1}BD`$ has nonnegative off-diagonal rates and row sums equal to $`-D^{-1}r`$. Use $`D^{-1}r`$ as the vector of counted exit rates. If an exponential stage precedes the cycle, finishing that stage is silent and enters the cycle start. Every counted exit returns to the initial state of the complete simulator. This leaves no need for a running bin clock in the generator and gives independent output gaps.
+In both cycle constructions, let $`r`$ be the positive or nonnegative output column and $`H=(-B)^{-1}r`$. Irreducibility of the cycle and a nonzero output imply that $`H`$ is strictly positive. The integral of the waiting density gives $`H_0=1`$ at the designated cycle start. Let $`D`$ be the diagonal matrix with diagonal $`H`$. The no-click matrix $`D^{-1}BD`$ has nonnegative off-diagonal rates and row sums equal to $`-D^{-1}r`$. Use $`D^{-1}r`$ as the vector of counted exit rates. If an exponential stage precedes the cycle, finishing that stage is silent and enters the cycle start. Every counted exit returns to the initial state of the complete simulator. This leaves no need for a running bin clock in the generator and gives independent output gaps.
 
 ## Requested parameter checks
 
