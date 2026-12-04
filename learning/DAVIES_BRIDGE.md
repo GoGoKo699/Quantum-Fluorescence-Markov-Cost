@@ -31,7 +31,7 @@ Summing those masses gives the observable empty-window probability $`V(t)`$. A p
 For a reachable irreducible block $`A`$ of $`D_0`$, choose its positive Perron right vector $`h`$ and real Perron eigenvalue $`r`$. Then
 
 ```math
-\operatorname{diag}(h)^{-1}(A-rI)\operatorname{diag}(h)
+\mathrm{diag}(h)^{-1}(A-rI)\mathrm{diag}(h)
 ```
 
 is conservative. Apply Davies's inequality to a complex eigenvalue after this shift. If the resulting eigenvalue is $`-u+iv`$, a block with $`m`$ states satisfies

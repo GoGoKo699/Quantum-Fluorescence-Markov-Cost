@@ -13,7 +13,7 @@ The stationary checks compare the quantum and classical void probability at four
 
 The cases include real poles, a repeated pole at the critical drive, a regular four-state cycle at a sector boundary, nonuniform cycles up to 273 states, and the underdamped perfect-efficiency limit. That limit tests the waiting-law zero and the pole gap. The analytical argument supplies the impossibility result.
 
-The verifier also checks the five stationary samples, spectral sector slack, and quantitative separation margin above $8\times10^{-5}$ in the [finite-timing example](../science/finite-timing.md).
+The verifier also checks the five stationary samples, spectral sector slack, and quantitative separation margin above $`8\times10^{-5}`$ in the [finite-timing example](../science/finite-timing.md).
 
 A successful run ends with the following lines.
 
