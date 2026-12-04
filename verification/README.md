@@ -1,0 +1,23 @@
+# Reproduce the numerical checks
+
+From the repository root, run the verifier with Python 3.10 or later.
+
+```sh
+python -m pip install -r verification/requirements.txt
+python verification/verify.py
+```
+
+The verifier builds the emitter's hidden no-click generator directly from its Hamiltonian and jump operator. It checks the physical waiting transform against the rational formula at real and complex Laplace arguments. It then constructs classical serial chains or nonuniform directed cycles, verifies positive rates and reset normalization, and compares their transforms with the optical calculation.
+
+The stationary checks compare the quantum and classical void probability at four delays and the density of a two-click record with a final empty interval. Three dark-count rates cover the clean detector and two independent Poisson backgrounds. Both simulators treat the recorded clicks as unlabelled.
+
+The cases include real poles, a repeated pole at the critical drive, a regular four-state cycle at a sector boundary, nonuniform cycles up to 273 states, and the underdamped perfect-efficiency limit. That limit tests the waiting-law zero and the pole gap. The analytical argument supplies the impossibility result.
+
+The verifier also checks the five stationary samples, spectral sector slack, and quantitative separation margin above $`8\times10^{-5}`$ in the [finite-timing example](../science/finite-timing.md).
+
+A successful run ends with the following lines.
+
+```text
+Five-window three-state exclusion margin: 8.77973482e-05
+Waiting transforms, directed cycles, and unlabelled dark-count records agree.
+```
