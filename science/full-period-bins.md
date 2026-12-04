@@ -14,8 +14,8 @@ The poles are $`-q`$ and $`-h\pm ib`$. Take a whole number of periods per bin, $
 | --- | ---: |
 | $`g=0`$ | 1 |
 | $`g>0`$ and $`b^2\geq gh`$ | 2 |
-| $`g>0`$, $`b^2<gh`$ and $`\nu\leq g/\sqrt3`$ | 3 |
-| $`g>0`$, $`b^2<gh`$ and $`\nu>g/\sqrt3`$ | 4 |
+| $`g>0`$, $`b^2 \lt gh`$ and $`\nu\leq g/\sqrt3`$ | 3 |
+| $`g>0`$, $`b^2 \lt gh`$ and $`\nu>g/\sqrt3`$ | 4 |
 
 The lower bound allows arbitrary hidden state across clicks. Each upper bound uses a counted reset and therefore reproduces the full sequence of binned gaps.
 
@@ -81,7 +81,7 @@ Set $`A_\nu=(h^2+\nu^2)/(g^2+\nu^2)`$. Because $`\nu\leq b`$ and $`h>g`$, $`A_\n
 
 ## Four-state simulator
 
-For $`b^2<gh`$ and $`\nu>g/\sqrt3`$, set
+For $`b^2 \lt gh`$ and $`\nu>g/\sqrt3`$, set
 
 ```math
 \begin{aligned}
@@ -127,7 +127,7 @@ At $`a=1`$, both cases have $`x=1/2`$, $`q=1/2`$, $`g=3/4`$ and $`h=5/4`$.
 
 As a strict reduction from the exact-timestamp cost, $`a=1`$, $`\Omega^2=13/8`$ and $`\eta=19/26`$ give $`b=\sqrt{13}/4`$, $`g=3/4`$ and $`f_R(0)=-1/22`$. The timestamps require five states by the fluorescence spectral result. Whole-period bins of width $`8\pi/\sqrt{13}`$ require exactly four. At a width of three full periods the same parameters require exactly three.
 
-The reduction can be arbitrarily large. Set $`a=1`$ and choose $`0<x<1`$, $`b^2=3x/4`$, $`\Omega^2=1+3x(1-x)/4`$ and $`\eta=1-x^2(3+x)/(4\Omega^2)`$. Then $`b^2<gh`$ and $`b>g/\sqrt3`$. One-period binning costs exactly four states while the timestamp count $`\lceil\pi/\arctan(\sqrt{3x})\rceil`$ diverges as $`x`$ decreases to zero.
+The reduction can be arbitrarily large. Set $`a=1`$ and choose $`0 \lt x<1`$, $`b^2=3x/4`$, $`\Omega^2=1+3x(1-x)/4`$ and $`\eta=1-x^2(3+x)/(4\Omega^2)`$. Then $`b^2 \lt gh`$ and $`b>g/\sqrt3`$. One-period binning costs exactly four states while the timestamp count $`\lceil\pi/\arctan(\sqrt{3x})\rceil`$ diverges as $`x`$ decreases to zero.
 
 ## Sources and scope
 
