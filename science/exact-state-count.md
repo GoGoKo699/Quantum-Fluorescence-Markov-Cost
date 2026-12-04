@@ -2,14 +2,14 @@
 
 For the stationary fluorescence model, let $`n_{\ast}`$ be the minimum number of internal states in a time-homogeneous Markov arrival process that exactly reproduces the unlabelled arrival times. For all finite independent Poisson dark-count rates $`d\geq 0`$,
 
-$$
+```math
 n_{\ast}=\begin{cases}
-3, & 0<\Omega\leq \gamma/2,\\[2pt]
-\infty, & \Omega>\gamma/2\text{ and }\eta=1,\\[2pt]
+3, & 0<\Omega\leq \gamma/2,\\
+\infty, & \Omega>\gamma/2\text{ and }\eta=1,\\
 \left\lceil\dfrac{\pi}{\arctan(g/b)}\right\rceil,
 & \Omega>\gamma/2\text{ and }0<\eta<1.
 \end{cases}
-$$
+```
 
 Here $`g`$ is the real-part gap between the real pole and the oscillatory pair, and $`b`$ is the positive imaginary frequency. Both are defined by the [waiting-time law](model.md#waiting-poles). The proof allows arbitrary silent transitions and same-state arrivals in the classical process. It places no renewal restriction on the competing process.
 
@@ -22,7 +22,7 @@ Suppose the detected-signal waiting law has a pair $`r_0-g\pm ib`$. The observed
 Entrywise nonnegativity of the silent semigroup makes this block visible at least at its Perron decay rate. After some fixed time $`\tau>0`$, a positive mass can reach a state of $`C`$ without an arrival. From that point, retaining only paths that stay in $`C`$ gives a lower bound on the void. The inequality
 
 $$
-e^{Cu}\mathbf 1\ \geq\ \frac{e^{\kappa u}}{\max_j h_j}\,h
+e^{Cu}\mathbf 1\ \geq\ \frac{e^{\kappa u}}{\max_j h_j} h
 \qquad (u\geq 0)
 $$
 
@@ -101,7 +101,7 @@ To check positivity, on $`[\alpha,2\pi]`$ the bound $`\cos\psi+(g/b)\sin\psi\leq
 Let $`A=Q+r_0 I`$. Since $`r_0<0`$, the column
 
 $$
-H=(-A)^{-1}f=\int_0^\infty e^{At} f\,dt
+H=(-A)^{-1}f=\int_0^\infty e^{At} f dt
 $$
 
 is finite. It is componentwise positive because the cycle is irreducible and some entries of $`f`$ are positive. With $`e_1`$ the first coordinate column, the candidate density is

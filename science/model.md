@@ -18,12 +18,12 @@ $$
 A spontaneous emission resets the emitter to the ground state. For the next waiting interval, $`c_g(0)=1`$ and $`c_e(0)=0`$. With $`B=\Omega^2-a^2`$ and $`k=a\Omega^2`$, the next-emission density is $`w_1(t)=\gamma\lvert c_e(t)\rvert^2`$ and its Laplace transform is
 
 $$
-w_1(t)=k e^{-at}\frac{1-\cos(\sqrt B\,t)}{B},
+w_1(t)=k e^{-at}\frac{1-\cos(\sqrt B t)}{B},
 \qquad
 W_1(s)=\frac{k}{(s+a)^3+B(s+a)}.
 $$
 
-When $`B<0`$ the cosine becomes a hyperbolic cosine with argument $`\sqrt{-B}\,t`$. The quotient in the density is then $`(\cosh(\sqrt{-B}\,t)-1)/(-B)`$. At $`B=0`$ its continuous limit is $`t^2/2`$.
+When $`B<0`$ the cosine becomes a hyperbolic cosine with argument $`\sqrt{-B} t`$. The quotient in the density is then $`(\cosh(\sqrt{-B} t)-1)/(-B)`$. At $`B=0`$ its continuous limit is $`t^2/2`$.
 
 Both registered and missed physical emissions reset the emitter. The time between consecutive registered signal events is the sum of a geometrically distributed number of independent physical emission intervals. Its density $`w_\eta`$ therefore has transform
 
@@ -57,7 +57,7 @@ For $`\Omega>a`$ and imperfect detection, the real pole lies strictly to the rig
 For a stationary point process, let $`V(t)`$ be the probability of no arrivals in an interval of length $`t`$. If $`S_\eta`$ is the signal waiting-time survival function, the stationary renewal construction gives
 
 $$
-V_\eta(t)=\lambda_\eta\int_t^\infty S_\eta(u)\,du.
+V_\eta(t)=\lambda_\eta\int_t^\infty S_\eta(u) du.
 $$
 
 In a random-time observation, intervals are length biased. Conditional on an interval of length $`u`$, the forward waiting time is uniform from zero to $`u`$. The formula follows by averaging this residual time. In particular $`V_\eta''(t)=\lambda_\eta w_\eta(t)`$. Two integrations from infinity preserve each nonzero exponential rate and its polynomial degree, so $`V_\eta`$ retains all waiting poles with their multiplicities. Independence of the dark counts gives the void probability of the unlabelled record as

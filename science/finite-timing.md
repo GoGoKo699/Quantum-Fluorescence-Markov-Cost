@@ -6,7 +6,7 @@ An exact state count concerns the entire timestamp law. Five specified time wind
 
 Open a window of length $`t`$ at a stationary time and score one if it contains no recorded clicks. The mean score is the stationary void probability $`V(t)`$. Choose the window origins independently of the point record. This requires stationarity but does not require identifying whether any click came from the emitter or the detector background.
 
-Use $`a=\gamma/2`$, drive $`\Omega>a`$, efficiency $`0<\eta\leq1`$ and independent dark-count rate $`d\geq0`$. Write the three poles of the detected signal waiting density as $`r_0`$ and $`r_\pm=r_0-g\pm ib`$, and write $`A_j`$ for their density coefficients. The signal rate is $`\lambda_\eta`$. The stationary residual time of the renewal source has survival $`\lambda_\eta\int_t^\infty S(u)\,du`$, where $`S(t)`$ is the survival after a detected signal click. Independence of the dark process gives
+Use $`a=\gamma/2`$, drive $`\Omega>a`$, efficiency $`0<\eta\leq1`$ and independent dark-count rate $`d\geq0`$. Write the three poles of the detected signal waiting density as $`r_0`$ and $`r_\pm=r_0-g\pm ib`$, and write $`A_j`$ for their density coefficients. The signal rate is $`\lambda_\eta`$. The stationary residual time of the renewal source has survival $`\lambda_\eta\int_t^\infty S(u) du`$, where $`S(t)`$ is the survival after a detected signal click. Independence of the dark process gives
 
 $$
 V(t)=\sum_{j=0,+,-}c_j e^{(r_j-d)t},
