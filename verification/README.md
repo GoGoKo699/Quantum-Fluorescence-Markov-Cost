@@ -21,3 +21,13 @@ A successful run ends with the following lines.
 Five-window three-state exclusion margin: 8.77973482e-05
 Waiting transforms, directed cycles, and unlabelled dark-count records agree.
 ```
+
+## Full-period elapsed-gap checks
+
+Run the elapsed-gap verifier from the repository root with the same requirements.
+
+```sh
+python verification/verify_full_period.py
+```
+
+The verifier constructs the reset generators and compares their sampled survival with the fluorescence survival. It checks nonnegative rates, normalization, and preservation of the bin probabilities in the one-, two-, three-, and four-state regimes. The checks include both reference examples and cases in which the timestamp count exceeds four. The [full-period proof](../science/full-period-bins.md) supplies the minimum-state claims.

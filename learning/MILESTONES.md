@@ -1,13 +1,13 @@
 # Fluorescence state count in 30 milestones
 
-The first 13 milestones assemble the optical and probability models and the generator inequality. The following 17 derive the observed poles, prove and attain the minimum state count, and connect it to finite timing observations. The [Davies bridge](DAVIES_BRIDGE.md) gives the source reading and a worked critical-drive example.
+The first 13 milestones assemble the optical and probability models and the generator inequality. The following 17 develop the exact timestamp and full-period state counts and connect them to finite timing observations. Read [Lindqvist §§2.1–2.3.1](PHASE_TYPE_BRIDGE.md) for absorption times, representation order, and Coxian phases. The [Davies bridge](DAVIES_BRIDGE.md) gives the spectral reference and a worked critical-drive example.
 
 | Phase | Milestones | Understanding target |
 | --- | --- | --- |
 | Background and preliminaries | [M01](#m01-driven-emitter)–[M07](#m07-poles-and-decay-modes) | Build the waiting transform from a driven emitter and its detection process. |
-| Background and preliminaries | [M08](#m08-stationary-observation)–[M13](#m13-the-conservative-spectral-sector) | Connect empty windows to autonomous hidden dynamics and the state-count constraint. |
-| Narrative and innovation | [M14](#m14-the-fluorescence-transform)–[M20](#m20-the-state-count-lower-bound) | Extract poles from the observed stream and turn them into a universal lower bound. |
-| Narrative and innovation | [M21](#m21-three-real-poles)–[M27](#m27-background-events-in-the-simulator) | Construct a classical realization that uses exactly as many states as the bound requires. |
+| Background and preliminaries | [M08](#m08-stationary-observation)–[M13](#m13-the-conservative-spectral-sector) | Connect empty windows and post-click gaps to phase-type waiting laws and hidden dynamics. |
+| Narrative and innovation | [M14](#m14-the-fluorescence-transform)–[M20](#m20-the-state-count-lower-bound) | Extract continuous and sampled modes and use them to bound the autonomous state count. |
+| Narrative and innovation | [M21](#m21-three-real-poles)–[M27](#m27-background-events-in-the-simulator) | Construct exact classical realizations for timestamps and full-period bins. |
 | Narrative and innovation | [M28](#m28-state-counts-near-perfect-detection)–[M30](#m30-one-account-of-the-result) | Interpret the divergence, the scope of finite timing evidence, and the complete result. |
 
 ## Background and preliminaries
@@ -116,11 +116,11 @@ The first 13 milestones assemble the optical and probability models and the gene
 
 **Question.** When does a single absorption-time model reproduce a complete click stream?
 
-**Target and connection.** Describe a waiting law using a transient generator, start state, and exit rates. A restart to the same state distribution after each exit makes the sequence of waits a renewal process.
+**Target and connection.** Describe a waiting law using a transient generator, start state, and exit rates. A restart to the same state distribution after each exit makes the sequence of waits a renewal process. Use Lindqvist’s Eqs. (3)–(4) to derive both the post-click survival and its density from the same no-click matrix.
 
 **Dependencies.** M03, M09–M10.
 
-**Source.** [Exact simulator](../science/exact-state-count.md).
+**Source.** [Lindqvist §2.1 and the absorption-time formulas](PHASE_TYPE_BRIDGE.md#read-the-transient-generator) · [Exact simulator](../science/exact-state-count.md).
 
 ### M12 Positivity and reachable paths
 
@@ -168,11 +168,11 @@ The first 13 milestones assemble the optical and probability models and the gene
 
 **Question.** Which poles can be seen when timing starts at a stationary instant?
 
-**Target and connection.** Track each decay mode as the density is integrated to give survival and integrated again to give stationary residual survival. Each pole here is nonzero, so both integrations preserve its location and order.
+**Target and connection.** Track each decay mode as the density is integrated to give survival and integrated again to give stationary residual survival. Each pole here is nonzero, so both integrations preserve its location and order. For elapsed gaps, sample the post-click survival at bin edges and show that a full-period bin merges the complex conjugate pair into one sampled decay.
 
 **Dependencies.** M07–M09, M15.
 
-**Source.** [Stationary void and poles](../science/model.md).
+**Source.** [Stationary void and poles](../science/model.md) · [Full-period survival](../science/full-period-bins.md#fluorescence-gap-and-the-sampled-survival).
 
 ### M17 Independent dark counts
 
@@ -208,21 +208,21 @@ The first 13 milestones assemble the optical and probability models and the gene
 
 **Question.** How many internal states are forced by the observed gap and frequency?
 
-**Target and connection.** Apply the sector bound to the shifted block and bound its damping by the measured pole gap. Recover the integer threshold and explain why a separated frequency with zero gap excludes every finite autonomous Markov arrival model.
+**Target and connection.** Apply the sector bound to the shifted block and bound its damping by the measured pole gap. Recover the timestamp threshold and explain why a separated frequency with zero gap excludes every finite autonomous Markov arrival model. For full-period bins, determine when a negative initial density forces a nonreal generator pair and use the three-state trace inequality to test the shortest compatible frequency.
 
 **Dependencies.** M15, M17–M19.
 
-**Source.** [Minimum state count](../science/exact-state-count.md) · [Davies Eq. (6)](https://arxiv.org/pdf/1001.1693v1#page=6).
+**Source.** [Minimum timestamp count](../science/exact-state-count.md) · [Davies Eq. (6)](https://arxiv.org/pdf/1001.1693v1#page=6) · [Full-period lower bound](../science/full-period-bins.md#lower-bound-with-persistent-hidden-state).
 
 ### M21 Three real poles
 
 **Question.** How can three exponential stages reproduce the law when all poles are real?
 
-**Target and connection.** Factor the normalized transform into three positive-rate exponential transforms, allowing repeated rates. At critical drive with perfect detection, the single pole has order three, which forces three dimensions.
+**Target and connection.** Factor the normalized transform into three positive-rate exponential transforms, allowing repeated rates. At critical drive with perfect detection, the single pole has order three, which forces three dimensions. Then use the two-phase Coxian in Lindqvist §2.3.1 to compare early exit with a compulsory second phase. In the full-period example, derive the first-phase click rate exactly.
 
 **Dependencies.** M06–M07, M11, M14–M16.
 
-**Source.** [Three-state construction](../science/exact-state-count.md) · [Critical-drive example](DAVIES_BRIDGE.md#work-through-the-critical-drive).
+**Source.** [Three-state timestamp construction](../science/exact-state-count.md) · [Critical-drive example](DAVIES_BRIDGE.md#work-through-the-critical-drive) · [Lindqvist §2.3.1 and the Coxian gap example](PHASE_TYPE_BRIDGE.md#work-through-the-two-state-coxian).
 
 ### M22 The required output shape
 
@@ -258,11 +258,11 @@ The first 13 milestones assemble the optical and probability models and the gene
 
 **Question.** Why is the proposed output a valid list of nonnegative rates after normalization?
 
-**Target and connection.** Bound the partial products by the unit disk and keep their phases outside the arc that would give a negative output. The first two states have zero output, in line with the zero initial density and slope.
+**Target and connection.** Bound the partial products by the unit disk and keep their phases outside the arc that would give a negative output. The first two states have zero output, in line with the zero initial density and slope. In the full-period four-state model, check the three cycle output rates after adding a sine correction that is zero at every bin edge.
 
 **Dependencies.** M22–M24.
 
-**Source.** [Output positivity](../science/exact-state-count.md).
+**Source.** [Timestamp output positivity](../science/exact-state-count.md) · [Four-state full-period simulator](../science/full-period-bins.md#four-state-simulator).
 
 ### M26 Normalizing the simulator
 
@@ -308,8 +308,8 @@ The first 13 milestones assemble the optical and probability models and the gene
 
 **Question.** Why does an optical waiting law determine an exact classical state count?
 
-**Target and connection.** Trace the argument from resonant drive to the three visible poles, through the classical sector bound and the realizing simulator. Identify the role of stationary observation and independent background events. Relate the exact simulation statement and numerical reproduction to the finite-window certificate.
+**Target and connection.** Trace the argument from resonant drive to the three visible poles, through the classical sector bound and the realizing simulator. Identify the role of stationary observation and independent background events. Explain why phase-type order in Lindqvist §2.2 refers to one continuous distribution. Compare that order with the minimum over all continuous models matching the same full-period bin probabilities, and explain why the two minima can differ.
 
 **Dependencies.** M14–M29.
 
-**Source.** [Scientific overview](../science/README.md) · [Proof dependencies and research attribution](../references/RELATED_WORK.md) · [Reproduction](../verification/README.md).
+**Source.** [Scientific overview](../science/README.md) · [Lindqvist §2.2 and the sampled-law comparison](PHASE_TYPE_BRIDGE.md#compare-the-two-representation-problems) · [Reproduction](../verification/README.md).

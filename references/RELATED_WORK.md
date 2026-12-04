@@ -14,4 +14,8 @@ General positive-realization theory gives finite phase-type representations unde
 
 Fanizza, Lumbreras, and Winter discuss discrete-time output processes with oscillatory modes and large classical memory requirements. The continuous-time comparison here charges the states of a time-homogeneous Markov arrival process for matching a physical photon stream. The closest related project in this portfolio obtains an exact state count from binned click labels and identifies a timing alias. Its unlabelled click process is Poisson. Resonance fluorescence exposes the mode in timestamps alone, and the mode remains visible in stationary void probabilities under Poisson dark counts. [Fanizza, Lumbreras, and Winter 2024](https://doi.org/10.1007/s00220-023-04913-4) · [Quantum Waiting-Time Aliasing](https://github.com/GoGoKo699/Quantum-Waiting-Time-Aliasing/blob/08f08804f8c1ba7e3f2910993913d1563f9d832a/README.md)
 
-The bibliography records sources used in the model, exact proof, and finite-data argument.
+## Full-period elapsed-gap bins
+
+Lindqvist reviews phase-type survival, the order of a continuous distribution, and Coxian representations. The full-period problem fixes a bin law and minimizes over the continuous-time arrival models compatible with it. A conjugate pair can affect survival between bin edges while contributing zero at every edge. That mechanism supplies the four-state bound in the fluorescence record. [Lindqvist 2023, §§2.1–2.3.1](https://doi.org/10.1007/s10985-022-09547-7) · [Full-period proof](../science/full-period-bins.md)
+
+The bibliography records sources used in the model, exact proofs, and finite-data argument.

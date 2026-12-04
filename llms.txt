@@ -12,20 +12,25 @@ timestamps of a resonantly driven two-level emitter.
 - science/exact-state-count.md proves the lower bound and constructs the
   attaining variable-rate cycle. It covers real poles, independent Poisson
   dark counts, and the divergence as detection becomes perfect.
+- science/full-period-bins.md proves the exact one-to-four-state count for
+  elapsed fluorescence gaps binned over complete periods at zero dark counts.
 - science/finite-timing.md gives the finite-window exclusion test and its scope.
 - references/RELATED_WORK.md and references/references.bib give attribution.
 
 ## Study
 
 - learning/README.md introduces the learning order.
-- learning/DAVIES_BRIDGE.md maps the selected source, E. B. Davies's Embeddable
-  Markov Matrices, to the project.
+- learning/PHASE_TYPE_BRIDGE.md applies the Lindqvist educational anchor to
+  gap survival and Coxian chains. learning/DAVIES_BRIDGE.md explains the
+  generator bound in the exact-timestamp proof.
 - learning/MILESTONES.md gives the 30 linked milestones.
 
 ## Reproduce
 
 - verification/README.md gives exact commands, tested regimes, and check limits.
+- verification/verify_full_period.py checks the reference, threshold, and
+  additional parameter cases for elapsed-gap binning.
 
-The state threshold concerns exact timestamp laws. The finite-window exclusion
-is a separate statistical result. The lower bound permits post-click memory;
-the matching simulator can use a reset without imposing it on the comparator.
+The timestamp and full-period bin thresholds refer to their respective records.
+The finite-window exclusion is a separate statistical result. Each lower bound
+allows post-click memory in the comparison class, and the constructions use resets.
