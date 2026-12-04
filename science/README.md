@@ -5,5 +5,6 @@ A photon detection resets the emitter to its ground state. At resonant drive, th
 1. [Model](model.md) derives the waiting law from conditional two-level dynamics and independent thinning. It defines the stationary record and allowed classical arrival models.
 2. [Exact state count](exact-state-count.md) proves the spectral obstruction, constructs the smallest cycle allowed by that obstruction, and handles independent Poisson dark counts through stationary void probabilities.
 3. [Finite timing](finite-timing.md) gives a quantified five-window exclusion of three-state autonomous models and explains the scope of finite-data inference for fixed state budgets.
+4. [Full-period elapsed-gap bins](full-period-bins.md) proves the exact state count for the zero-dark-count record when each bin spans a whole number of oscillation periods.
 
 The construction provides a classical simulator for the full stationary record at finite efficiency. The finite-window proofs only use stationary no-count events. See [related work](../references/RELATED_WORK.md) and [verification](../verification/README.md) for attribution and numerical checks.

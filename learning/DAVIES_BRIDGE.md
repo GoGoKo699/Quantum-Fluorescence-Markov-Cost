@@ -2,7 +2,7 @@
 
 Imagine opening a photon counter at a randomly chosen instant and asking how often the display stays blank for a duration $`t`$. Repeat at several durations. The empty-window probability records the dynamics of the source even though the detector only reports click times. The project uses this observable to count the minimum hidden states of an autonomous classical simulator.
 
-The educational anchor is **E. B. Davies, *Embeddable Markov Matrices***, *Electronic Journal of Probability* **15**, 1474–1486 (2010). Use the author's version dated January 11, 2010 for the section and PDF page references below. [Open author copy](https://arxiv.org/pdf/1001.1693v1) · [Version of record](https://doi.org/10.1214/EJP.v15-733)
+The spectral reference is **E. B. Davies, *Embeddable Markov Matrices***, *Electronic Journal of Probability* **15**, 1474–1486 (2010). Use the author's version dated January 11, 2010 for the section and PDF page references below. [Open author copy](https://arxiv.org/pdf/1001.1693v1) · [Version of record](https://doi.org/10.1214/EJP.v15-733)
 
 ## Targeted reading
 
