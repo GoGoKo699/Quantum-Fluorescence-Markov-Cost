@@ -34,3 +34,10 @@ timestamps of a resonantly driven two-level emitter.
 The timestamp and full-period bin thresholds refer to their respective records.
 The finite-window exclusion is a separate statistical result. Each lower bound
 allows post-click memory in the comparison class, and the constructions use resets.
+
+## What one fixed-duration count distribution forces
+
+For every fixed duration T > 0, [the full stationary count distribution](science/extension.md) requires at least min{M, 9} classical states when exact timestamps cost M. The timestamp construction gives equality for M ≤ 9. A single void probability would have no such power.
+- Derivation and limits — science/extension.md
+- Worked exercise — learning/MILESTONES.md
+- Numerical checks — verification/check_extension.py

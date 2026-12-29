@@ -8,3 +8,7 @@ A photon detection resets the emitter to its ground state. At resonant drive, th
 4. [Full-period elapsed-gap bins](full-period-bins.md) proves the exact state count for the zero-dark-count record when each bin spans a whole number of oscillation periods.
 
 The construction provides a classical simulator for the full stationary record at finite efficiency. The finite-window proofs only use stationary no-count events. See [related work](../references/RELATED_WORK.md) and [verification](../verification/README.md) for attribution and numerical checks.
+
+## What one fixed-duration count distribution forces
+
+For every fixed duration T > 0, [the full stationary count distribution](extension.md) requires at least min{M, 9} classical states when exact timestamps cost M. The timestamp construction gives equality for M ≤ 9. A single void probability would have no such power.

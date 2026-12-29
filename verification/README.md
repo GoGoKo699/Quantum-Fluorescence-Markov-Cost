@@ -31,3 +31,7 @@ python verification/verify_full_period.py
 ```
 
 The verifier constructs the reset generators and compares their sampled survival with the fluorescence survival. It checks nonnegative rates, normalization, and preservation of the bin probabilities in the one-, two-, three-, and four-state regimes. The checks include both reference examples and cases in which the timestamp count exceeds four. The [full-period proof](../science/full-period-bins.md) supplies the minimum-state claims.
+
+## What one fixed-duration count distribution forces
+
+From the repository root run `python3 verification/check_extension.py`. The [script](check_extension.py) checks finite instances of the [argument](../science/extension.md). Its assertions do not certify the general theorem.

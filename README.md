@@ -14,6 +14,12 @@ Here $`g`$ is the real-part gap from the dominant waiting-time pole to the compl
 
 An exact simulator uses a directed cycle with tuned transition rates. Its observed jumps reset the cycle, and the probability density for two closely spaced fluorescence detections vanishes quadratically. The lower bound permits arbitrary hidden transitions, state-dependent clicks, and hidden memory across clicks. It uses the probability of seeing no counts in a stationary time window. Any finite independent Poisson dark-count rate leaves the exact state threshold unchanged. A separate five-window test gives a finite error margin against all three-state models in the oscillatory regime.
 
+## What one fixed-duration count distribution forces
+
+For every fixed duration T > 0, [the full stationary count distribution](science/extension.md) requires at least min{M, 9} classical states when exact timestamps cost M. The timestamp construction gives equality for M ≤ 9. A single void probability would have no such power.
+
+[Worked exercise](learning/MILESTONES.md) · [Finite check](verification/check_extension.py)
+
 ## Full-period fluorescence bins
 
 When the detector records the bin of each completed gap and the bin spans a whole number of oscillation periods, the exact count is **one, two, three, or four states** at zero dark counts. The four-state simulator uses an oscillation that vanishes at every bin boundary. The full-period proof includes a two-state Coxian example and a family whose exact-timestamp cost diverges while the binned cost stays at four.
