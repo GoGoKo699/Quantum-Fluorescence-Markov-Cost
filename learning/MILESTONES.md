@@ -313,3 +313,9 @@ The first 13 milestones assemble the optical and probability models and the gene
 **Dependencies.** M14–M29.
 
 **Source.** [Scientific overview](../science/README.md) · [Lindqvist §2.2 and the sampled-law comparison](PHASE_TYPE_BRIDGE.md#compare-the-two-representation-problems) · [Reproduction](../verification/README.md).
+
+## Apply the final milestone
+
+**Contrast a count law with a single probability.** For γ = 2, Ω² = 13/8, η = 19/26 and zero dark counts, x = 1/2 yields g = 3/4 and b = √13/4. Then ceil(π/arctan(g/b)) = 5. The one-window count law forces five states, although a Poisson process of rate −ln Pr(no clicks)/T matches its void probability with one. Explain why evaluating the generating function only at zero loses information.
+
+[Full derivation](../science/extension.md) · [Overview](../README.md)
