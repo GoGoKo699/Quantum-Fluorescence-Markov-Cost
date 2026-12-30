@@ -12,3 +12,7 @@ The construction provides a classical simulator for the full stationary record a
 ## What one fixed-duration count distribution forces
 
 For every fixed duration T > 0, [the full stationary count distribution](extension.md) requires at least min{M, 9} classical states when exact timestamps cost M. The timestamp construction gives equality for M ≤ 9. A single void probability would have no such power.
+
+## [A random duration restores the full memory cost](random-clock.md)
+
+For an independent, hidden Poisson number of fixed time steps, one exact count law forces the full timestamp memory cost, even when that cost is infinite.

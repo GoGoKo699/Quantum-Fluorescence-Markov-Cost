@@ -35,3 +35,7 @@ The verifier constructs the reset generators and compares their sampled survival
 ## What one fixed-duration count distribution forces
 
 From the repository root run `python3 verification/check_extension.py`. The [script](check_extension.py) checks finite instances of the [argument](../science/extension.md). Its assertions do not certify the general theorem.
+
+## [A random duration restores the full memory cost](../science/random-clock.md)
+
+Run `python3 verification/check_random-clock.py` from the repository root with Python 3.11 and numpy, scipy. Successful execution ends without an assertion failure. The finite examples exercise the calculation under the assumptions on the linked page. The general conclusion uses the proof there.
