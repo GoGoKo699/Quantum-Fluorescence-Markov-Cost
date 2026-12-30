@@ -320,8 +320,8 @@ The first 13 milestones assemble the optical and probability models and the gene
 
 [Full derivation](../science/extension.md) · [Overview](../README.md)
 
-## Apply the final milestone
+## Compare observation clocks
 
-Compare zero, one and two possible time steps with an unbounded Poisson clock. Locate the step in the large-z proof that needs a growing exponential separation.
+Compare a clock supported on zero, one and two time steps with an unbounded Poisson clock. Locate the step in the large-z proof that needs a growing exponential separation.
 
 [Compare with the derivation](../science/random-clock.md) · [Reproduce a finite case](../verification/check_random-clock.py)
