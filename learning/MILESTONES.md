@@ -319,3 +319,9 @@ The first 13 milestones assemble the optical and probability models and the gene
 **Contrast a count law with a single probability.** For γ = 2, Ω² = 13/8, η = 19/26 and zero dark counts, x = 1/2 yields g = 3/4 and b = √13/4. Then ceil(π/arctan(g/b)) = 5. The one-window count law forces five states, although a Poisson process of rate −ln Pr(no clicks)/T matches its void probability with one. Explain why evaluating the generating function only at zero loses information.
 
 [Full derivation](../science/extension.md) · [Overview](../README.md)
+
+## Compare observation clocks
+
+Compare a clock supported on zero, one and two time steps with an unbounded Poisson clock. Locate the step in the large-z proof that needs a growing exponential separation.
+
+[Compare with the derivation](../science/random-clock.md) · [Reproduce a finite case](../verification/check_random-clock.py)

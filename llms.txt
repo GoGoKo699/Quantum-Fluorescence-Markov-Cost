@@ -41,3 +41,8 @@ For every fixed duration T > 0, [the full stationary count distribution](science
 - Derivation and limits — science/extension.md
 - Worked exercise — learning/MILESTONES.md
 - Numerical checks — verification/check_extension.py
+
+## A random duration restores the full memory cost
+
+- [Model and proof](science/random-clock.md) — For an independent, hidden Poisson number of fixed time steps, one exact count law forces the full timestamp memory cost, even when that cost is infinite.
+- [Finite check](verification/check_random-clock.py)
